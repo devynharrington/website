@@ -1,53 +1,49 @@
-{{ $disableImageOptimization := .Site.Params.disableImageOptimization | default false }}
-<article
-  class="{{ if not .Site.Params.homepage.showRecent }}
-    h-full
-  {{ end }} flex flex-col items-center justify-center text-center">
-  <header class="relative px-1 py-1 flex flex-col items-center mb-3">
-    {{ with .Site.Params.Author.image }}
-      {{ $authorImage := "" }}
-      {{ if or (strings.HasPrefix . "http:") (strings.HasPrefix . "https:") }}
-        {{ $authorImage = resources.GetRemote . }}
-      {{ else }}
-        {{ $authorImage = resources.Get . }}
+{{- $author := .Site.Params.Author -}}
+{{- $linkedin := "" -}}
+{{- range $author.links -}}
+  {{- with .linkedin }}{{ $linkedin = . }}{{ end -}}
+{{- end -}}
+<div class="home-portfolio">
+  <header class="home-hero">
+    <div class="home-profile">
+      <p class="home-kicker">{{ .Params.role }}</p>
+      <h1>{{ $author.name }}</h1>
+      <p class="home-intro">{{ .Params.intro }}</p>
+      <div class="home-actions">
+        <a class="home-button" href="{{ "about/" | relLangURL }}">About me <span class="home-arrow" aria-hidden="true"></span></a>
+        {{ partial "author-links.html" . }}
+      </div>
+    </div>
+    <div class="home-portrait">
+      {{ with resources.Get "images/home/network.svg" }}
+        <img class="home-network nozoom" alt="" src="{{ (. | fingerprint).RelPermalink }}" width="720" height="440">
       {{ end }}
-      {{ if $authorImage }}
-        {{ $authorImage = partial "author-image-crop.html" (dict "image" $authorImage "crop" $.Site.Params.Author.imageCrop) }}
-        {{ $final := $authorImage }}
-        {{ $zoomImage := $authorImage | fingerprint "sha256" }}
-        {{ if not (or $disableImageOptimization (eq $authorImage.MediaType.SubType "svg")) }}
-          {{ $final = $authorImage.Fill (print "288x288 Center q" ( $.Site.Params.Author.imagequality | default "96" )) }}
-        {{ end }}
-        <button class="profile-portrait__open mb-2" type="button" aria-label="Open portrait of {{ $.Site.Params.Author.name | default `Author` }}" onclick="document.getElementById('profile-portrait-dialog').showModal()">
-          <img
-            class="h-36 w-36 rounded-full nozoom"
-            width="144"
-            height="144"
-            alt="{{ $.Site.Params.Author.name | default `Author` }}"
-            src="{{ $final.RelPermalink }}">
+      {{ with resources.Get $author.image }}
+        {{ $photo := partial "author-image-crop.html" (dict "image" . "crop" $author.imageCrop) }}
+        {{ $small := $photo.Resize "640x webp q91" }}
+        {{ $large := $photo.Resize "1100x webp q92" }}
+        <button class="profile-portrait__open" type="button" aria-label="Enlarge portrait of {{ $author.name }}" aria-haspopup="dialog" onclick="document.getElementById('profile-portrait-dialog').showModal()">
+          <img class="nozoom" src="{{ $small.RelPermalink }}" width="640" height="640" alt="{{ $author.name }}" fetchpriority="high">
         </button>
-        <dialog id="profile-portrait-dialog" class="profile-portrait__dialog" onclick="if(event.target===this)this.close()">
+        <dialog id="profile-portrait-dialog" class="profile-portrait__dialog" aria-label="Portrait of {{ $author.name }}" onclick="if(event.target===this)this.close()">
           <div class="profile-portrait__panel">
-            <button class="profile-portrait__close" type="button" aria-label="Close portrait" onclick="document.getElementById('profile-portrait-dialog').close()">Close&nbsp; ×</button>
-            <img class="profile-portrait__image nozoom" src="{{ $zoomImage.RelPermalink }}" width="800" height="800" alt="{{ $.Site.Params.Author.name | default `Author` }}">
+            <button class="profile-portrait__close" type="button" onclick="this.closest('dialog').close()">Close ×</button>
+            <img class="profile-portrait__image nozoom" src="{{ $large.RelPermalink }}" width="1100" height="1100" loading="lazy" alt="{{ $author.name }}">
           </div>
         </dialog>
       {{ end }}
-    {{ end }}
-    <h1 class="text-4xl font-extrabold">
-      {{ .Site.Params.Author.name | default .Site.Title }}
-    </h1>
-    {{ with .Site.Params.Author.headline }}
-      <h2 class="text-xl text-neutral-500 dark:text-neutral-400">
-        {{ . | markdownify }}
-      </h2>
-    {{ end }}
-    <div class="mt-1 text-2xl">
-      {{ partialCached "author-links.html" . }}
     </div>
   </header>
-  <section class="prose dark:prose-invert w-full">{{ .Content }}</section>
-</article>
-<section>
-  {{ partial "recent-articles/main.html" . }}
-</section>
+
+  {{ .Content }}
+
+  {{ with $linkedin }}
+    <section class="home-connect" aria-labelledby="home-connect-title">
+      <div>
+        <h2 id="home-connect-title">Let’s Connect</h2>
+        <p>Working on a VCF build or making the move from military service to tech? I’d love to hear from you.</p>
+      </div>
+      <a class="home-button" href="{{ . }}" rel="me noopener noreferrer" target="_blank">{{ partial "icon.html" "linkedin" }} Connect on LinkedIn</a>
+    </section>
+  {{ end }}
+</div>

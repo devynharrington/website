@@ -1,0 +1,20 @@
+<section class="home-section home-explore" aria-labelledby="home-explore-title">
+  <h2 id="home-explore-title">Explore My Work</h2>
+  <div class="home-cards">
+    {{ range .Page.Params.explore }}
+      {{ $src := .image }}
+      {{ with resources.Get (strings.TrimPrefix "/" $src) }}
+        {{ $src = (.Resize "840x webp q86").RelPermalink }}
+      {{ end }}
+      <a class="home-card" href="{{ .url | relURL }}">
+        <div class="home-card-image">
+          <img class="nozoom" src="{{ $src }}" width="720" height="360" alt="">
+        </div>
+        <div class="home-card-copy">
+          <h3>{{ .title }} <span class="home-arrow" aria-hidden="true"></span></h3>
+          <p>{{ .text }}</p>
+        </div>
+      </a>
+    {{ end }}
+  </div>
+</section>

@@ -6,3 +6,7 @@
   {{- $codeCopyJS := resources.Get "js/code.js" | minify | fingerprint "sha512" -}}
   <script defer src="{{ $codeCopyJS.RelPermalink }}" integrity="{{ $codeCopyJS.Data.Integrity }}"></script>
 {{- end -}}
+{{- if .IsHome -}}
+  {{- $homeCSS := resources.Get "css/portfolio-home.css" | minify | fingerprint "sha512" -}}
+  <link rel="stylesheet" href="{{ $homeCSS.RelPermalink }}" integrity="{{ $homeCSS.Data.Integrity }}">
+{{- end -}}

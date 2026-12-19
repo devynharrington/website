@@ -1,32 +1,48 @@
-{{/* layouts/shortcodes/recent-articles.html */}}
-
-{{ $limit := (.Get "limit" | default "3" | int) }}
-
-{{/* Combine the site's writing sections, then show the newest entries by date. */}}
-{{ $pages := where site.RegularPages "Type" "in" (slice "vcf" "homelab" "posts" "blog" "academics" "journey" "military") }}
-{{ if eq (len $pages) 0 }}
-  {{ $pages = site.RegularPages }}
-{{ end }}
-
-{{ $pages = first $limit (sort $pages "Date" "desc") }}
-
-<div class="recent-articles">
-  {{ range $pages }}
-    <article class="recent-article">
-      <a class="recent-article__title" href="{{ .RelPermalink }}">
-        {{ .Title }}
-      </a>
-      {{ with .Params.description }}
-        <div class="recent-article__summary">
-          {{ . }}
-        </div>
-      {{ else }}
-        {{ with .Summary }}
-          <div class="recent-article__summary">
-            {{ . | plainify }}
-          </div>
+{{- $limit := .Get "limit" | default 3 | int -}}
+{{- $pages := where site.RegularPages "Section" "in" (slice "vcf" "homelab" "posts" "blog" "academics" "journey" "military") -}}
+<div class="home-latest-list">
+  {{ range first $limit (sort $pages "Date" "desc") }}
+    {{ $section := .Section }}
+    {{ $label := .CurrentSection.Title }}
+    {{ $preview := index ($.Page.Params.previews | default dict) .RelPermalink | default dict }}
+    {{ $src := $preview.image | default "" }}
+    {{ if not $src }}
+      {{ with .Params.images }}{{ $src = index . 0 }}{{ end }}
+    {{ end }}
+    {{ if not $src }}
+      {{ with .Params.featureimage }}{{ $src = printf "/%s" (strings.TrimPrefix "/" .) }}{{ end }}
+    {{ end }}
+    {{ if not $src }}
+      {{ range $.Page.Params.explore }}
+        {{ if eq .url (printf "/%s/" $section) }}{{ $src = .image }}{{ end }}
+      {{ end }}
+    {{ end }}
+    {{ with $src }}
+      {{ with resources.Get (strings.TrimPrefix "/" .) }}
+        {{ if eq .MediaType.Type "image/svg+xml" }}
+          {{ $src = (. | fingerprint).RelPermalink }}
+        {{ else }}
+          {{ $src = (.Resize "560x webp q85").RelPermalink }}
         {{ end }}
       {{ end }}
+    {{ end }}
+    <article>
+      <a class="home-story" href="{{ .RelPermalink }}">
+        {{ with $src }}
+          <div class="home-story-image">
+            <img class="nozoom" src="{{ . | relURL }}" alt="" loading="lazy" width="400" height="240">
+          </div>
+        {{ end }}
+        <div class="home-story-copy">
+          <div class="home-meta">
+            <span>{{ $label }}</span>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+          </div>
+          <h3>{{ .Title }}</h3>
+          <p>{{ $preview.text | default .Description | default .Summary | plainify | truncate 175 }}</p>
+        </div>
+        <span class="home-arrow" aria-hidden="true"></span>
+      </a>
     </article>
   {{ end }}
 </div>
