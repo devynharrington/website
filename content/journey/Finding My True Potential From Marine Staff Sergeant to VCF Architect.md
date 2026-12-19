@@ -1,7 +1,7 @@
 +++
 title = "Finding My True Potential: From Marine Staff Sergeant to VCF Architect and Practice Manager"
 date = "2026-08-28"
-lastmod = "2026-11-13"
+lastmod = "2026-12-18"
 draft = false
 slug = "from-marine-to-vcf-architect"
 description = "How military service, VMware Federal SkillBridge, and ClearBridge's investment in people helped me grow from Marine Staff Sergeant into a VCF Architect, Broadcom Knight, and Practice Manager."
@@ -102,9 +102,9 @@ The human connection matters too. ClearBridge brought me to Tampa for a team gat
 
 {{< lab-product-image src="/images/career/clearbridge-journey/clearbridge-topgolf-tampa-team.jpg" alt="ClearBridge Technology Group colleagues gathered at Topgolf in Tampa" caption="The ClearBridge Tampa gathering gave a distributed team the chance to build relationships face to face." width="900px" height="auto" variant="technical" >}}
 
-That investment continues at VMware Explore in Las Vegas, where I will join fellow Knights Chelsea Bumgarner, Bernard Smith, and Jeremy Forguson. At booth 111, ClearBridge will feature a prerecorded presentation I created about my one-node nested VCF environment. I will be there afterward to answer questions and talk with anyone curious about how I built the lab. The week will also include technical sessions, conversations with product experts and the partner community, and a special Knights event at BattleBots.
+ClearBridge's lineup for VMware Explore 2026 in Las Vegas included fellow Knights Chelsea Bumgarner, Bernard Smith, Jeremy Forguson, and me. At booth 111, I shared a prerecorded walkthrough of the nested VCF 9.1 environment I built on a single server at home. I explained how memory tiering helped me fit the lab on one host and shared what I learned troubleshooting the deployment. The week's schedule also included technical sessions and a special Knights event at BattleBots.
 
-{{< lab-product-image src="/images/career/clearbridge-journey/clearbridge-vmware-explore-2026.jpg" alt="ClearBridge Technology Group VMware Explore Las Vegas 2026 booth 111 announcement" caption="ClearBridge will be at VMware Explore 2026 in Las Vegas, where technical learning, partner relationships, and community come together." width="900px" height="auto" variant="technical" >}}
+{{< lab-product-image src="/images/career/clearbridge-journey/clearbridge-vmware-explore-2026.jpg" alt="ClearBridge Technology Group VMware Explore Las Vegas 2026 booth 111 announcement" caption="ClearBridge’s booth 111 announcement for VMware Explore 2026 in Las Vegas." width="900px" height="auto" variant="technical" >}}
 
 ## ClearBridge Gave Me Room to Build
 
@@ -161,7 +161,9 @@ The annual allowance matters because realistic enterprise home labs are expensiv
 
 ## Turning Growth Into Opportunity for Others
 
-Learning has never been limited to the technology in front of me. At Excelsior University, I earned an MBA and a Master of Science in Cybersecurity with a 4.0 GPA in both programs. This past year, I applied to UNCG's PhD in Business Administration program with a planned concentration in Information Systems. The cohort filled with earlier applicants, but I was encouraged to reapply next year. I am considering it, especially with in-state tuition and ClearBridge's education support. Greensboro has a personal connection too: my wife attended UNCG, and I played baseball at Greensboro College before joining the Marine Corps.
+Learning has always been a significant part of my professional development. After earning my MBA and Master of Science in Cybersecurity at Excelsior University, I decided to take that journey a step further by pursuing a Doctor of Business Administration with a concentration in Cybersecurity Operations.
+
+I recently shared more about that journey and what motivated me to pursue a doctorate in [One Class at a Time — My Path to a Doctorate](/journey/one-class-at-a-time/).
 
 ClearBridge offers eligible regular full-time employees up to $5,250 annually for approved tuition, books, and fees. Courses require advance manager and HR approval, with documentation due within 30 days of completion. Although the benefit does not automatically approve a degree or course, it creates a meaningful path for continued education.
 
