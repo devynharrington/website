@@ -1,0 +1,17 @@
+{{ define "main" }}
+  {{/* The credential cards are the section content. There is no article feed. */}}
+  {{ .Scratch.Set "scope" "list" }}
+  <header>
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+    <div class="mt-1 mb-2 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+      {{ partial "article-meta/list.html" (dict "context" . "scope" "single") }}
+    </div>
+  </header>
+  <section class="mt-0 prose flex max-w-full flex-col dark:prose-invert lg:flex-row mb-10">
+    <div class="min-w-0 min-h-0 max-w-prose w-full">
+      {{ .Content }}
+    </div>
+  </section>
+  {{/* Keep the theme's existing /certifications/page/1/ redirect. */}}
+  {{ partial "pagination.html" . }}
+{{ end }}
