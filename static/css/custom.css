@@ -696,6 +696,11 @@ details.toc-right a.toc-active::before {
   text-align: center;
 }
 
+/* Keep the graduation cap in frame on the Journey listing. */
+.thumbnail img[src*="/images/journey/one-class-at-a-time"] {
+  object-position: 50% 2%;
+}
+
 /* Journey article supporting-photo rows */
 .journey-photo-pair {
   display: grid;
