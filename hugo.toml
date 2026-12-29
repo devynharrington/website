@@ -2,6 +2,14 @@ baseURL = "https://devynharrington.com/"
 title = "Devyn Harrington"
 theme = "blowfish"
 
+# Give Blowfish a separate thumbnail path so inline images keep their original URLs.
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "static/images/vcf"
+  target = "assets/images/lab-thumbnails"
+
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
