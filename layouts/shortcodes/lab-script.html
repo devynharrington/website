@@ -1,0 +1,11 @@
+{{- $name := .Get "src" -}}
+{{- $language := .Get "lang" | default "bash" -}}
+{{- with .Page.Resources.Get $name -}}
+  <p><a href="{{ .RelPermalink }}" download="{{ $name }}">Download {{ $name }}</a></p>
+  <details class="compact-manifest">
+    <summary>Read the script before running it</summary>
+    <div class="highlight-wrapper">{{ transform.Highlight .Content $language "" }}</div>
+  </details>
+{{- else -}}
+  {{- errorf "Missing script %q at %s" $name .Position -}}
+{{- end -}}

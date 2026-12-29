@@ -1,0 +1,77 @@
+/* Let a reader pan the original terminal and licensing screens inside the image dialog. */
+@media (max-width: 900px) {
+  .article-content .lab-product-image__dialog[open] .lab-product-image__panel {
+    justify-content: safe center !important;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+
+  .article-content .lab-product-image__dialog[open] .lab-product-image__panel img {
+    flex: none;
+    max-width: none !important;
+  }
+
+  .article-content .lab-product-image__dialog[open] .lab-product-image__close {
+    position: fixed !important;
+    top: 6vh !important;
+    right: 8vw !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .article-content .highlight-wrapper > .copy-button {
+    visibility: visible;
+    width: 4rem;
+  }
+
+  /* Keep the copy control above the command and its flags in view. */
+  .article-content .highlight-wrapper:has(.copy-button) pre {
+    padding-top: 2.25rem;
+  }
+
+  .article-content .highlight pre code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: .8125rem;
+    line-height: 1.55;
+  }
+
+  .article-content .highlight pre code > span > span {
+    min-width: 0;
+  }
+
+  #single_header h1 {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+    line-height: 1.16;
+  }
+
+  div.toc {
+    padding-inline-start: 0;
+  }
+
+  details.toc nav ul {
+    margin-block: 0;
+    font-size: .94rem;
+    line-height: 1.45;
+  }
+}
+
+@media (max-width: 420px) {
+  .article-content table :is(th, td) {
+    padding-inline: .25rem;
+  }
+}
+
+#single_header h1,
+.article-content :is(h2, h3) {
+  text-wrap: balance;
+}
+
+.article-content details > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.article-content details > summary:hover {
+  text-decoration: underline;
+}
