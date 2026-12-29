@@ -2,6 +2,8 @@
 title = "Deploying a Supervisor in VCF 9: What Actually Matters"
 date = "2026-03-21"
 draft = false
+featureimage = "images/lab-thumbnails/supervisor/1.5supervisor.png"
+showHero = false
 description = "A practical field-focused walkthrough of deploying a Supervisor in VMware Cloud Foundation 9, with emphasis on networking design, VPC versus NSX Classic, Tier-0 architecture, routing, VKS operations, and preparing the platform for namespaces and Supervisor Services."
 tags = ["VCF", "VMware", "Supervisor", "NSX", "VKS", "Kubernetes", "VCF Automation", "VPC"]
 categories = ["VCF"]

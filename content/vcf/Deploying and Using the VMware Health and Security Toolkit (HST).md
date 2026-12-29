@@ -2,6 +2,8 @@
 title = "Deploying and Using the VMware Health and Security Toolkit (HST)"
 date = "2026-03-10"
 draft = false
+featureimage = "images/lab-thumbnails/hst-tool/16hstofflinelogin.png"
+showHero = false
 description = "A complete walkthrough of deploying the VMware Health and Security Toolkit appliance and performing infrastructure health and security assessments."
 tags = ["VMware", "Security", "VCF", "Infrastructure", "Assessment"]
 categories = ["VCF"]

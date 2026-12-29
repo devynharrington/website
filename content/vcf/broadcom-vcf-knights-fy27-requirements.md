@@ -5,7 +5,6 @@ draft = false
 description = "How VKS counts, which two VCF specializations to choose, what to finish before nomination, and why May 1 matters if you’re already a Knight."
 images = ["/images/vcf/broadcom-vcf-knights-fy27-requirements.png"]
 featureimage = "images/vcf/broadcom-vcf-knights-fy27-requirements.png"
-hideFeatureImage = true
 tags = ["Broadcom Knights", "VMware Cloud Foundation", "VCF", "VKS", "VCAP", "Certification"]
 categories = ["VCF"]
 showDate = true

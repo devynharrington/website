@@ -2,6 +2,8 @@
 title = "After the Supervisor: Deploying VKS Workloads from Harbor in an Air-Gapped VCF 9 Environment"
 date = "2026-05-14"
 draft = false
+featureimage = "images/lab-thumbnails/vks-airgapped-harbor/02-high-level-vks-harbor-workflow.png"
+showHero = false
 description = "A field-focused walkthrough of moving from a working VCF 9 Supervisor to VKS workload deployment in an air-gapped environment using Bitnami Harbor, additional trusted CAs, Kubernetes secrets, Vaultwarden, and service exposure."
 tags = ["VCF", "VMware", "VKS", "vSphere Supervisor", "Harbor", "Air-Gapped", "Kubernetes", "VCF Automation", "All Apps", "NSX"]
 categories = ["VCF"]

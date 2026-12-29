@@ -696,21 +696,44 @@ details.toc-right a.toc-active::before {
   text-align: center;
 }
 
-/* Keep the Home Lab thumbnail proportions when the list stacks on mobile. */
-.article-link--simple:has(a[href^="/homelab/"]) .thumbnail {
+/* Preserve the desktop thumbnail proportions in the stacked mobile lists. */
+.article-link--simple:has(a[href^="/homelab/"], a[href^="/vcf/"]) .thumbnail {
   aspect-ratio: 5 / 3;
 }
 
-/* Keep all five deployment stages and the capacity figures in frame. */
-.thumbnail img[src*="/01-successful-five-stage-deployment"] {
+/* Fit wide diagrams and screens without clipping their labels. */
+.thumbnail img[src*="/01-successful-five-stage-deployment"],
+.thumbnail img[src*="/supervisor/1.5supervisor"],
+.thumbnail img[src*="/h006-installer-new-vcf-fleet"] {
   object-fit: contain;
   background: #1b2b32;
 }
 
 .thumbnail img[src*="/social-preview-current-capacity"],
-.thumbnail img[src*="/minisforum-ms-a2-chassis"] {
+.thumbnail img[src*="/minisforum-ms-a2-chassis"],
+.thumbnail img[src*="/02-high-level-vks-harbor-workflow"] {
   object-fit: contain;
   background: white;
+}
+
+/* Keep the complete illustrations, titles and charts in the VCF thumbnails. */
+.thumbnail img[src*="/broadcom-vcf-knights-fy27-requirements"],
+.thumbnail img[src*="/vcf-9-1-upgrade-hero-v2"],
+.thumbnail img[src*="/knights-journey22"] {
+  object-fit: contain;
+  background: #061529;
+}
+
+.thumbnail img[src*="/vcf-automation-all-apps/2login"] {
+  object-position: left center;
+}
+
+.thumbnail img[src*="/cost-modeling/workload-showback1"] {
+  object-position: right center;
+}
+
+.thumbnail img[src*="/executive-cost-dashboard/screenshot47"] {
+  object-position: center 20%;
 }
 
 /* Keep the graduation cap in frame on the Journey listing. */

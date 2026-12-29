@@ -2,6 +2,8 @@
 title = "Building an Executive Cost Dashboard in VCF Operations"
 date = "2026-03-03"
 draft = false
+featureimage = "images/lab-thumbnails/executive-cost-dashboard/screenshot47.png"
+showHero = false
 description = "A structured walkthrough of creating a reusable VM cost view, executive dashboard, and exportable financial report inside VCF Operations."
 tags = ["VCF", "Cost Governance", "Operations", "VMware"]
 categories = ["VCF"]

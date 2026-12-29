@@ -2,6 +2,8 @@
 title = "Building an All Apps Organization in VCF Automation 9: What Actually Matters"
 date = "2026-04-16"
 draft = false
+featureimage = "images/lab-thumbnails/vcf-automation-all-apps/2login.png"
+showHero = false
 description = "A practical field-focused walkthrough of building an All Apps Organization in VMware Cloud Foundation 9 using VCF Automation, with emphasis on regions, quotas, networking design, and why manual setup matters over quick start."
 tags = ["VCF", "VMware", "VCF Automation", "All Apps", "NSX", "Automation", "Cloud"]
 categories = ["VCF"]

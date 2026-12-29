@@ -2,6 +2,8 @@
 title = "From VCF 5.2 to VCF 9: What Modernization Actually Looks Like"
 date = "2026-02-26"
 draft = false
+featureimage = "images/lab-thumbnails/vcf-9-1-1-tepless-vks/h006-installer-new-vcf-fleet.png"
+showHero = false
 description = "A practical look at why moving from VCF 5.2 to VCF 9 is an architectural transition, not a simple upgrade, and how the greenfield decision changes everything."
 tags = ["VCF", "VMware", "NSX"]
 categories = ["VCF"]

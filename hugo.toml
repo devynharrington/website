@@ -9,6 +9,9 @@ theme = "blowfish"
 [[module.mounts]]
   source = "static/images/vcf"
   target = "assets/images/lab-thumbnails"
+[[module.mounts]]
+  source = "static/images/certification-journey"
+  target = "assets/images/lab-thumbnails/certification-journey"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
