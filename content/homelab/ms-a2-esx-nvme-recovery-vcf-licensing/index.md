@@ -596,6 +596,8 @@ Steps 10 and 11 of [Eric Nielsen’s VMUG Advantage guide](https://blogs.vmware.
 
 **I passed Refresher 2.** As of December 29, I’m still waiting to see a new expiration date and whether the 16/112 split carries forward. I’ll verify both allocations in Business Services against the personal-use portal and Operations.
 
+**Update, December 30, 2026.** The renewed 128 cores landed in Default. My 16-core split still had the original expiration date. I wrote up [how I found the 2028 subscription and changed vCenter’s primary license](/homelab/vmug-advantage-vcf-9-refresher-2-license-renewal/).
+
 ## What’s running on the MS-A2 now {#results}
 
 ESX and vCenter are both on **9.1.2.0100**, with all 16 physical cores licensed.

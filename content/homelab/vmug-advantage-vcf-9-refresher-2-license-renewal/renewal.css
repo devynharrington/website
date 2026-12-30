@@ -1,0 +1,94 @@
+/* These styles are loaded only by this walkthrough. */
+#single_header h1, .article-content :is(h2, h3) { text-wrap: balance; }
+.article-content h2 { scroll-margin-top: 5rem; }
+.article-content details > summary { cursor: pointer; font-weight: 600; }
+.article-content details > summary:hover { text-decoration: underline; }
+.article-content table {
+  display: table;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+.article-content table :is(th, td) {
+  vertical-align: top;
+  padding: .65rem .5rem;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.article-content table thead { background: rgb(100 140 175 / 12%); }
+.article-content table tbody tr:nth-child(even) { background: rgb(100 140 175 / 5%); }
+.article-content code { overflow-wrap: anywhere; }
+
+.renewal-pool {
+  margin: 1.6rem 0;
+  padding: 1.25rem;
+  border: 1px solid #345669;
+  border-radius: .65rem;
+  color: #edf8fa;
+  background: #102c39;
+  font-variant-numeric: tabular-nums;
+}
+.article-content .renewal-pool figcaption {
+  margin: 0 0 .85rem;
+  color: inherit;
+  font-size: 1.075rem;
+  line-height: 1.4;
+  font-weight: bold;
+}
+.renewal-capacity {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: .3rem;
+}
+.renewal-capacity span { background: #294c60; padding: .8rem; line-height: 1.4; font-size: .9rem; }
+.renewal-capacity span:last-child { color: #092b39; background: #63e3ce; }
+.renewal-capacity b { display:block; font-size: 1.15rem; color: inherit; }
+.renewal-used { margin-top: .95rem; font-size: .94rem; }
+.article-content .renewal-used strong { color: #fff; }
+
+/* The controls stay in view when panning a full-size capture. */
+.lab-product-image__panel .figure-zoom {
+  position: absolute;
+  top: .5rem;
+  left: .75rem;
+  border: 1px solid #27b9eb;
+  border-radius: .3rem;
+  background: #17343e;
+  color: #fff;
+  padding: .35rem .75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+.figure-viewport {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: flex;
+}
+.figure-viewport img {
+  cursor: zoom-in;
+  flex: none;
+  margin: auto !important;
+}
+.figure-viewport.actual-size img {
+  max-height: none !important;
+  max-width: none !important;
+  cursor: zoom-out;
+}
+html:has(.lab-product-image__dialog[open]) { overflow: hidden; }
+@media (max-width: 640px) {
+  #single_header h1 { font-size: clamp(1.45rem, 7vw, 2rem); line-height: 1.16; }
+  div.toc { padding-inline-start: 0; }
+  details.toc nav ul { margin-block: 0; font-size: .94rem; line-height: 1.45; }
+  .article-content table { font-size: .83rem; line-height: 1.45; }
+  .article-content table :is(th, td) { padding: .6rem .28rem; }
+  .renewal-pool { padding: .9rem; }
+  .renewal-capacity { grid-template-columns: 1fr; gap: .65rem; }
+  .renewal-capacity span { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .4rem; padding: .65rem; }
+  .renewal-capacity b { font-size: .98rem; }
+  .lab-product-image__dialog[open] .lab-product-image__panel { padding-inline: .4rem !important; }
+}
+details.toc > summary::after { content: "+"; float: right; }
+details.toc[open] > summary::after { content: "−"; }
