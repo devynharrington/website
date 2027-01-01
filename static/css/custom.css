@@ -262,7 +262,8 @@ details.toc-right a.toc-active::before {
   align-items: start;
 }
 
-.about-story--leadership .about-story__text p + p {
+.about-story--leadership .about-story__text p + p,
+.about-education__text p + p {
   margin-top: 1rem;
 }
 
