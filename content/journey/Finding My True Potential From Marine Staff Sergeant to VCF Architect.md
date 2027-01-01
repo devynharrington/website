@@ -100,25 +100,11 @@ ClearBridge's lineup for VMware Explore 2026 in Las Vegas included fellow Knight
 
 {{< lab-product-image src="/images/career/clearbridge-journey/clearbridge-vmware-explore-2026.jpg" alt="ClearBridge Technology Group VMware Explore Las Vegas 2026 booth 111 announcement" caption="ClearBridge’s booth 111 announcement for VMware Explore 2026 in Las Vegas." width="900px" height="auto" variant="technical" >}}
 
-## ClearBridge Gave Me Room to Build
-
-When someone asks who might be a good fit for a project, it’s easy to think of the people you’ve worked with before. What if the best fit is someone you’ve never met?
-
-I built an internal tool at ClearBridge that brings consultants’ skills, certifications, and availability together in one place. Say a customer needs help with NSX next month. We can look across teams to see who has that experience and who’ll be available when the work starts.
-
-That gives me a reason to reach out to someone I might have overlooked and ask what they’ve worked on and what they’d like to try next.
-
-My background is in infrastructure, so I leaned on AI tools as I learned to build the platform. One of my favorite parts was working with a colleague to figure out what would help the team most. Together, we put those ideas into a funding proposal for leadership.
-
-ClearBridge surprised me with its Q2 2026 Distinguished Achievement Award for the project.
-
-{{< lab-product-image src="/images/career/clearbridge-journey/clearbridge-distinguished-achievement-award.png" alt="Devyn Harrington listed among ClearBridge’s Q2 2026 award winners" width="400px" height="auto" variant="technical" >}}
-
 ## From Broadcom Knights to My Home Lab {#knighted-across-five-vcf-disciplines}
 
 ClearBridge nominated me for the Broadcom Knights program. In 2026, I earned [Knight recognition in five specializations](/certifications/#broadcom-knights) across VCF Automation, Networking, Operations, Storage, and vSphere Kubernetes Service (VKS).
 
-The program gave me access to VMUG Advantage and the software licenses I use in [my home lab](/homelab/).
+Through the program, I got access to VMUG Advantage and the software licenses I use in [the home lab I showed at VMware Explore](/homelab/).
 
 <span id="a-new-investment-in-broadcom-knights"></span>ClearBridge helped with certification expenses and introduced an incentive program for eligible Knights that includes an annual allowance for lab equipment, training, and education.
 
