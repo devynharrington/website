@@ -596,9 +596,20 @@ details.toc-right a.toc-active::before {
   line-height: 1.65;
 }
 
-.knight-feature__body .portfolio-button {
-  display: inline-flex;
+.knight-feature__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
   margin-top: 0.35rem;
+}
+
+.knight-feature__links .portfolio-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: min(100%, 14rem);
 }
 
 .knight-feature__image {

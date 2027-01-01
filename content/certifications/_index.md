@@ -31,7 +31,10 @@ My credentials reflect the work I do in the field: building and modernizing VMwa
     <p>Broadcom Knights recognizes partner professionals whose technical knowledge is backed by field experience, customer impact, leadership, and contribution to the technical community. For me, it represents the practical work behind the credentials and the teammates, customers, and projects that continue to shape that experience.</p>
     <p>My recognition spans all five specializations: VCF Operations, VCF Automation, VCF Networking, VCF Storage, and vSphere Kubernetes Service.</p>
     <p>These are recognition program badges, presented separately from my certifications.</p>
-    <a class="portfolio-button portfolio-button--primary" href="/vcf/my-certifications-journey-toward-broadcom-knights-eligibility/">Read My Broadcom Knights Journey</a>
+    <div class="knight-feature__links">
+      <a class="portfolio-button portfolio-button--primary" href="https://expert.broadcom.com/partners/consulting-services/clearbridge-technology-group/knights/1053" rel="me">View my Knight profile <span aria-hidden="true">↗</span></a>
+      <a class="portfolio-button" href="/vcf/my-certifications-journey-toward-broadcom-knights-eligibility/">Read my Knights journey</a>
+    </div>
   </div>
   <div class="knight-feature__viewer">
     {{< sharp-diagram src="/images/recognition/broadcom-vcf-knighted.jpg" type="image/jpeg" ratio="1 / 1" alt="Broadcom Knights Program recognition graphic stating I have been Knighted" >}}
