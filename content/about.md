@@ -55,7 +55,7 @@ My work combines hands-on VCF delivery with practice leadership and mentorship.
 <div class="about-education">
   <div class="about-story__text about-education__text">
     <p>I’m currently pursuing a <a href="/journey/one-class-at-a-time/#dba">Doctor of Business Administration (DBA)</a> with a concentration in Cybersecurity Operations at <a href="https://www.excelsior.edu">Excelsior University</a>. I also earned my bachelor’s degree in Technology Management, MBA, and Master of Science in Cybersecurity there.</p>
-    <p>My current credentials include advanced and Certified Expert certifications across VMware Cloud Foundation implementation, architecture, operations, networking, storage, automation, VKS, and sales. My latest Certified Expert credentials cover both VCF Operations Architecture and VCF Operations Implementation.</p>
+    <p>I hold <a href="/certifications/#advanced-vcf-certifications">VMware Certified Advanced Professional (VCAP) certifications</a> and <a href="/certifications/#vcf-certified-expert-credentials">Broadcom Certified Expert credentials</a> spanning VMware Cloud Foundation architecture, implementation, networking, storage, operations, automation, and Kubernetes.</p>
   </div>
   <div class="about-education__gallery">
     <div class="about-story__media">
