@@ -6,9 +6,8 @@
 <div class="home-portfolio">
   <header class="home-hero">
     <div class="home-profile">
-      <p class="home-kicker">{{ .Params.role }}</p>
       <h1>{{ $author.name }}</h1>
-      <p class="home-intro">{{ .Params.intro | .RenderString }}</p>
+      <div class="home-intro">{{ .RenderString (dict "display" "block") .Params.intro }}</div>
       <div class="home-actions">
         <a class="home-button" href="{{ "about/" | relLangURL }}">About me <span class="home-arrow" aria-hidden="true"></span></a>
         {{ partial "author-links.html" . }}

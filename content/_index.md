@@ -1,8 +1,12 @@
 ---
 title: ""
-description: "Devyn Harrington, Practice Manager, VMware Cloud Foundation Architect, Broadcom VCF Knight, and Marine Corps veteran. Field notes, home lab builds, and stories about leadership and education."
-role: Practice Manager & VCF Architect
-intro: I’m a Marine Corps veteran, [Broadcom VCF Knight](https://expert.broadcom.com/partners/consulting-services/clearbridge-technology-group/knights/1053), and [VMware vExpert](https://vexpert.vmware.com/directory/15256). At [ClearBridge](https://clearbridgetech.com/), I lead and mentor federal consultants and design VMware Cloud Foundation environments.
+description: "Devyn Harrington is a Practice Manager and VMware Cloud Foundation Architect at ClearBridge. Explore his VCF field notes, home lab builds, and leadership stories."
+intro: |
+  I’m a Practice Manager and VMware Cloud Foundation Architect at [ClearBridge](https://clearbridgetech.com/).
+
+  I lead and mentor a team of consultants. Together, we design, deploy, and troubleshoot private clouds for federal agencies.
+
+  I’m also a Marine Corps veteran, [Broadcom VCF Knight](https://expert.broadcom.com/partners/consulting-services/clearbridge-technology-group/knights/1053), and [VMware vExpert](https://vexpert.vmware.com/directory/15256).
 explore:
   - title: VCF Field Notes
     url: /vcf/
