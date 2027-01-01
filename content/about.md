@@ -36,6 +36,7 @@ My work combines hands-on VCF delivery with practice leadership and mentorship.
   <span class="about-chip">VCF Architecture & Modernization</span>
   <span class="about-chip">Federal & DoW Environments</span>
   <span class="about-chip">Broadcom VCF Knight</span>
+  <a class="about-chip" href="https://vexpert.vmware.com/directory/15256" rel="me">VMware vExpert</a>
 </div>
 
 ## From the Marine Corps to Cloud Infrastructure

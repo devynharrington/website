@@ -545,6 +545,32 @@ details.toc-right a.toc-active::before {
   opacity: 0.85;
 }
 
+.vexpert-feature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1.25rem 0 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid rgba(14, 165, 233, 0.3);
+  border-radius: 1rem;
+  background: linear-gradient(135deg, rgba(30, 64, 175, 0.09), rgba(8, 145, 178, 0.07));
+}
+.vexpert-feature__text { flex: 1 1 20rem; }
+.vexpert-feature__text p { margin: 0 0 1rem; line-height: 1.6; }
+.vexpert-feature__text .section-kicker { margin-bottom: .5rem; }
+.vexpert-feature__text .portfolio-button { display: inline-flex; align-items: center; gap: .5rem; }
+.vexpert-badges { display: flex; gap: 1.25rem; }
+.vexpert-badges span {
+  display: grid;
+  justify-items: center;
+  gap: .6rem;
+  font-size: .85rem;
+  font-weight: 650;
+}
+.vexpert-badges span img { margin: 0; width: 4.5rem; height: auto; }
+
 .knight-feature {
   display: grid;
   grid-template-columns: 1fr;

@@ -1,12 +1,26 @@
 +++
 title = "Certifications & Recognition"
-description = "Verified Broadcom Knights recognition, advanced VMware Cloud Foundation certifications, Certified Expert partner credentials, and supporting credentials earned by Devyn Harrington."
+description = "VMware vExpert and Broadcom Knights recognition, advanced VMware Cloud Foundation certifications, Certified Expert partner credentials, and supporting credentials earned by Devyn Harrington."
 showDate = false
 showReadingTime = false
 showWordCount = false
 +++
 
-My credentials reflect the work I do in the field: building and modernizing VMware Cloud Foundation environments, solving operations, networking, storage, and automation challenges, enabling Kubernetes platforms, and translating technical requirements into delivery plans. Every badge below is stored locally and links to its individual public Credly record.
+My credentials reflect the work I do in the field: building and modernizing VMware Cloud Foundation environments, solving operations, networking, storage, and automation challenges, enabling Kubernetes platforms, and translating technical requirements into delivery plans.
+
+## VMware vExpert {#vexpert}
+
+<div class="vexpert-feature">
+  <div class="vexpert-feature__text">
+    <p class="section-kicker">Community recognition</p>
+    <p>As a VMware vExpert, I share what I learn in the field and in my home lab. I write <a href="/vcf/">VCF Field Notes</a>, publish <a href="/homelab/">step-by-step lab builds</a>, and share tools like my <a href="https://github.com/devynharrington/vcf-executive-cost-dashboard">VCF Operations cost dashboard</a>.</p>
+    <a class="portfolio-button portfolio-button--primary" href="https://vexpert.vmware.com/directory/15256" rel="me">View my vExpert profile <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="vexpert-badges">
+    <span><img src="/images/recognition/vexpert-blogger.png" class="nozoom" width="72" height="72" alt="">Blogger</span>
+    <span><img src="/images/recognition/vexpert-code-warrior.png" class="nozoom" width="72" height="72" alt="">Code Warrior</span>
+  </div>
+</div>
 
 ## Broadcom Knights
 

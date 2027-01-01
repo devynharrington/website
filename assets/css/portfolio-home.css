@@ -105,6 +105,15 @@ body {
   line-height: 1.62;
   text-wrap: pretty;
 }
+.home-intro a {
+  color: var(--home-accent);
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+  white-space: nowrap;
+}
+.home-intro a:hover { text-decoration-thickness: 2px; }
 .home-portrait {
   position: relative;
   isolation: isolate;
