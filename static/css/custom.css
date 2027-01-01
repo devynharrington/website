@@ -539,6 +539,31 @@ details.toc-right a.toc-active::before {
   line-height: 1.7;
 }
 
+.vcf-publication {
+  padding: 1.25rem clamp(1rem, 3vw, 1.5rem);
+  border-inline-start: 4px solid rgb(59, 130, 246);
+  border-radius: 0 0.85rem 0.85rem 0;
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.vcf-publication h2 {
+  margin: 0.35rem 0 0.5rem;
+  font-size: clamp(1.2rem, 2.4vw, 1.4rem);
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+.vcf-publication p {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.vcf-publication a {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-weight: 650;
+}
+
 .section-intro {
   max-width: 720px;
   margin-top: -0.5rem;

@@ -20,7 +20,7 @@ If you have not read that article yet, I recommend starting there first:
 
 [Deploying a Supervisor in VCF 9: What Actually Matters](https://devynharrington.com/vcf/deploying-a-supervisor-in-vcf-9-what-actually-matters/)
 
-This article picks up from that point.
+I shared an overview of this project in [Making VKS Work in an Air-Gapped Environment](https://www.broadcom.com/company/news/articles/knights/broadcom-knights-making-vks-work-air-gapped-environment) for Broadcom’s Knights series. Here, I’ll walk through the commands, YAML, and troubleshooting steps we used to deploy an application from Harbor.
 
 The assumption here is that the Supervisor is already running, the networking model was selected intentionally, and the environment is ready to move from platform enablement into real workload validation.
 

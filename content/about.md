@@ -25,6 +25,7 @@ My work combines hands-on VCF delivery with practice leadership and mentorship.
   <div class="about-story__text">
     <p>I translate customer requirements into practical architecture and delivery plans while mentoring consultants and supporting their professional development. My role stays close to the work from design decisions through implementation.</p>
     <p>I hold Broadcom Knight recognition across VCF Operations, VCF Automation, VCF Networking, VCF Storage, and vSphere Kubernetes Service, reflecting my technical expertise, customer impact, and continued contributions to the VCF community.</p>
+    <p>For Broadcom’s Knights series, I wrote <a href="https://www.broadcom.com/company/news/articles/knights/broadcom-knights-making-vks-work-air-gapped-environment" target="_blank" rel="noopener noreferrer">Making VKS Work in an Air-Gapped Environment</a> about how our team deployed and tested a Kubernetes application in VCF 9 without internet access.</p>
   </div>
   <div class="about-story__media">
     {{< sharp-diagram src="/images/about/devyn-vmware-leadership-v2.jpg" type="image/jpeg" ratio="108 / 145" alt="Devyn Harrington wearing VMware attire while supporting field delivery in Colorado" >}}
