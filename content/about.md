@@ -50,7 +50,7 @@ My work combines hands-on VCF delivery with practice leadership and mentorship.
   </div>
 </div>
 
-## Education, Certifications & Recognition
+## Education & Certifications {#education-certifications--recognition}
 
 <div class="about-education">
   <div class="about-story__text about-education__text">
