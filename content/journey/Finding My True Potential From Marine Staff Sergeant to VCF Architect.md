@@ -74,7 +74,7 @@ I joined ClearBridge Technology Group on May 12, 2025, as a Senior Consultant in
 
 {{< lab-product-image src="/images/career/clearbridge-journey/vmware-clearbridge-career-continuity.jpg" alt="VMware by Broadcom and ClearBridge Technology Group logos representing career continuity through the partner ecosystem" caption="A new company, but a continuing commitment to the VMware ecosystem and federal customers." width="820px" height="auto" variant="technical" >}}
 
-Tim Anderson played a major role in bringing me in. His honesty and genuine interest in my future made ClearBridge feel like a place where I could trust the leadership and grow. The transition was also easier because some of the relationships were already there. Larry Wingfield, my final manager at Broadcom, became my manager again at ClearBridge. After I became a Practice Manager, I was reunited with another former Broadcom manager, Jay Rue. Jay is also a Marine, so we share a perspective on accountability, leadership, and developing people.
+Tim Anderson played a major role in bringing me in. His honesty and genuine interest in my future made ClearBridge feel like a place where I could trust the leadership and grow. It also helped to see a familiar face. Larry Wingfield, my last manager at Broadcom, became my manager again at ClearBridge.
 
 Debra Korol has taught me a lot about staffing. It’s one thing to understand what a customer needs. It’s another to work out who can take it on, what else they’re committed to, and where they might need support.
 
@@ -108,7 +108,7 @@ I built an internal tool at ClearBridge that brings consultants’ skills, certi
 
 That gives me a reason to reach out to someone I might have overlooked and ask what they’ve worked on and what they’d like to try next.
 
-My background is in infrastructure, so I leaned on AI tools as I learned to build the platform. One of my favorite parts was working through ideas with Jay Rue. He helped shape what the tool could do for the team and worked with me on a funding proposal for leadership.
+My background is in infrastructure, so I leaned on AI tools as I learned to build the platform. One of my favorite parts was working with a colleague to figure out what would help the team most. Together, we put those ideas into a funding proposal for leadership.
 
 ClearBridge surprised me with its Q2 2026 Distinguished Achievement Award for the project.
 
