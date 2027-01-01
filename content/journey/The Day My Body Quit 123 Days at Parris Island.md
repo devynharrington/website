@@ -1,6 +1,7 @@
 +++
 title = "The Day My Body Quit: 124 Days at Parris Island"
 date = "2026-08-28"
+lastmod = "2027-01-01"
 draft = false
 slug = "the-day-my-body-quit-parris-island"
 description = "How a perfect Combat Fitness Test, rhabdomyolysis, medical hold, and a changed path through Parris Island taught me that perseverance sometimes means healing, waiting, and beginning again."
@@ -107,11 +108,9 @@ Back at Parris Island, Platoon 2064 kept training. I did not.
 
 My drill instructors tried to keep me with Golf Company. They wanted me back, and I wanted nothing more than to return. Medical had the final say. I was not healthy enough.
 
-Instead of packing for the Crucible with my platoon, I packed my seabags to leave it.
+I’d watched other recruits pack their gear. I never imagined I’d be packing mine just days before the Crucible.
 
-I had watched recruits dump their gear earlier in the cycle. Some had failed required events. Some could not adapt. In my mind, that was not my story. I had not quit. I had excelled physically right up until the moment my body failed me.
-
-Watching Platoon 2064 prepare for the Crucible while I emptied my foot locker remains one of the hardest memories I have from Parris Island. They were no longer simply other recruits. They were my brothers, and I was watching them continue without me.
+I can still picture the rest of Platoon 2064 getting ready while I emptied my foot locker. By then, those guys were my brothers. Watching them go on without me was one of the hardest parts of boot camp.
 
 ## Life in Evaluation Holding Platoon
 
