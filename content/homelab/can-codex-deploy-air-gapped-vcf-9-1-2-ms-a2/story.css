@@ -1,0 +1,45 @@
+/* Page-specific additions to the site's technical walkthrough typography. */
+#single_header h1, .article-content :is(h2,h3) { text-wrap: balance; }
+.article-content :is(h2,h3) { scroll-margin-top: 5rem; }
+.article-content :is(code,td,th) { overflow-wrap: anywhere; }
+.article-content table { display: table; width: 100%; font-variant-numeric: tabular-nums; }
+.article-content table :is(th,td) { vertical-align: top; padding: .6rem .5rem; }
+.article-content table thead { background: rgb(100 140 175 / 15%); }
+.article-content table tbody tr:nth-child(even) { background: rgb(100 140 175 / 6%); }
+.article-content details summary { cursor: pointer; line-height: 1.5; font-weight: 600; }
+.article-content details summary:hover { text-decoration: underline; }
+.article-content details { margin: .9rem 0; padding: .85rem 1rem; border-radius: .7rem; border: 1px solid #859ab654; }
+.article-content details > :last-child { margin-bottom: .1rem; }
+.article-content details[open] > summary { margin-bottom: .8rem; }
+.article-content details :is(pre, pre code) { white-space: pre-wrap; overflow-wrap: anywhere; word-break: normal; }
+.article-content details pre { tab-size: 2; }
+.article-content details pre code .line { display: block !important; }
+.article-content .ms-shot { display: block; margin: 1.55rem auto; }
+.article-content .ms-shot a { display: block; border: 1px solid #859ab644; border-radius: .65rem; background: #8ea4bc0a; padding: .28rem; cursor: zoom-in; }
+.article-content .ms-shot a:is(:hover,:focus-visible) { border-color: #3c98da; }
+.article-content .ms-shot a img { display: block; width: 100%; height: auto; margin: 0; border-radius: .43rem; cursor: zoom-in; }
+.article-content .ms-shot figcaption { margin: .5rem auto 0; text-align: center; text-wrap: pretty; font-size: .91rem; line-height: 1.5; }
+.ms-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem 1rem; margin: 1rem 0 .4rem; }
+.article-content .ms-grid .ms-shot { margin: 0; width: 100%; }
+.article-content .ms-grid img { object-fit: contain; aspect-ratio: 16/9; }
+.article-content .ms-grid figcaption { font-size: .85rem; text-align: left; }
+body:has(.ms-view[open]) { overflow: hidden; }
+.ms-view::backdrop { background: #030c1be8; }
+.ms-view { position: fixed; inset: 0; width: min(96vw, 1720px); max-width: none; height: 95vh; height: 95dvh; max-height: none; margin: auto; border: 1px solid #405a75; padding: 0; border-radius: .9rem; overflow: hidden; color: #f5f8ff; background: #101e30; }
+.ms-panel { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: 100%; }
+.ms-bar { display: flex; gap: .55rem; align-items: center; padding: .7rem; font-size: .95rem; font-variant-numeric: tabular-nums; }
+.ms-bar button { background: #1d3856; padding: .4rem .8rem; color: #fff; border: 1px solid #4b739b; border-radius: .5rem; min-height: 42px; line-height: 1.1; cursor: pointer; }
+.ms-bar button:is(:focus-visible,:hover) { background: #245883; }
+.ms-bar :is([data-next],[data-back]) { font-size: 1.2rem; min-width: 42px; }
+.ms-bar [data-zoom] { margin-left: auto; }
+.ms-view p { margin: .65rem auto; padding: 0 .8rem; max-width: 90ch; text-align: center; line-height: 1.45; font-size: .95rem; max-height: 21dvh; overflow: auto; }
+.ms-frame { display: flex; overflow: auto; overscroll-behavior: contain; background: #071424; }
+.ms-frame img { flex: none; object-fit: contain; width: 100%; height: 100%; max-width: none; max-height: none; margin: auto; cursor: zoom-in; }
+.ms-frame.ms-actual img { width: auto; height: auto; cursor: zoom-out; }
+@media(max-width: 600px) {
+  .ms-grid { grid-template-columns: 1fr; }
+  .ms-bar { gap: .24rem; font-size: .8rem; padding: .45rem .25rem; }
+  .ms-bar button { padding: .35rem; }
+  .ms-view p { font-size: .84rem; }
+  .article-content table :is(th,td) { padding: .5rem .25rem; font-size: .86rem; }
+}

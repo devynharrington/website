@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1500" width="1600" height="1500" role="img" aria-labelledby="title desc"><title id="title">One physical host, two separate networks</title><desc id="desc">Physical management stays connected. The nested domain shares the hypervisor and has no network uplink.</desc>
+<rect x="0" y="0" width="1600" height="1500" rx="0" fill="#f5f7fa" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="0" y="0" width="1600" height="166" rx="0" fill="#102941" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="50" y="42" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#92e7cc" text-anchor="start">DEVYN HARRINGTON     /     HOME LAB                                         •     MS-A2     •     VCF 9.1.2</text>
+<text x="1550" y="42" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="end">01   /   02</text>
+<text x="48" y="99" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#ffffff" text-anchor="start">One physical host, two separate networks</text>
+<text x="50" y="141" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#deebf5" text-anchor="start">Physical management stays connected. The nested domain shares the hypervisor and has no network uplink.</text>
+<rect x="50" y="194" width="734" height="120" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="72" y="231" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#195699" text-anchor="start">Mac mini   /   build workstation</text>
+<text x="72" y="265" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Codex runs here. I reviewed progress from my phone.</text>
+<text x="72" y="294" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">The mini reaches the physical management network.</text>
+<rect x="816" y="194" width="734" height="120" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="838" y="231" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#195699" text-anchor="start">Windows   /   image acquisition</text>
+<text x="838" y="265" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Reviewed files moved to the mini over a local share.</text>
+<text x="838" y="294" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">The share ended on the connected side.</text>
+<path d="M814 254H787m9 -9l-9 9 9 9" fill="none" stroke="#195699" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M410 315v27" fill="none" stroke="#195699" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="30" y="342" width="1540" height="1028" rx="22" fill="#ffffff" stroke="#b6c9d8" stroke-width="2" stroke-dasharray="none"/>
+<text x="59" y="388" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#102941" text-anchor="start">MINISFORUM MS-A2    /    physical ESX</text>
+<text x="1536" y="387" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#476176" text-anchor="end">16 cores   •   128 GB RAM   •   NVMe tiering</text>
+<rect x="60" y="412" width="728" height="120" rx="15" fill="#e7f0fc" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="82" y="449" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#195699" text-anchor="start">vSwitch0   /   physical management</text>
+<text x="82" y="483" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">vmnic0 uplink   •   ESX management   •   outer vCenter</text>
+<text x="82" y="512" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Physical Operations and License Server</text>
+<rect x="810" y="412" width="728" height="120" rx="15" fill="#e7f0fc" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="832" y="449" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#195699" text-anchor="start">4 TB NVMe   /   lab datastore</text>
+<text x="832" y="483" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">HTTPS upload and full readback on the outer host</text>
+<text x="832" y="512" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Thin VM disks and verified offline media</text>
+<text x="800" y="574" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#964d0d" text-anchor="middle">ADMINISTRATION AND MEDIA ONLY     •     NO NETWORK BRIDGE BETWEEN SWITCHES</text>
+<rect x="60" y="595" width="728" height="86" rx="15" fill="#fff3dc" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="810" y="595" width="728" height="86" rx="15" fill="#fff3dc" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="82" y="630" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#964d0d" text-anchor="start">Console access through physical vCenter</text>
+<text x="82" y="661" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Two-way Guest Operations on the admin VM only</text>
+<text x="832" y="630" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#964d0d" text-anchor="start">Read-only virtual DVD attachment</text>
+<text x="832" y="661" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Verified files cross as media. No guest SMB mount.</text>
+<rect x="59" y="704" width="1480" height="637" rx="18" fill="#f1faf7" stroke="#479e90" stroke-width="2" stroke-dasharray="none"/>
+<text x="82" y="750" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#006b62" text-anchor="start">vSwitch1    /    isolated    •    MTU 9000</text>
+<text x="1515" y="749" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#006b62" text-anchor="end">0 uplinks    /    0 VMkernel ports    /    no WAN or NAT</text>
+<rect x="83" y="778" width="605" height="156" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="105" y="815" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">VLAN 100   /   Infrastructure</text>
+<text x="105" y="849" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Admin VM   •   Ubuntu and Firefox</text>
+<text x="105" y="878" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Internal DNS   •   NTP</text>
+<text x="105" y="907" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Private CA   •   HTTPS file server</text>
+<rect x="727" y="778" width="351" height="156" rx="15" fill="#e3f5ef" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="749" y="815" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">Lab router</text>
+<text x="749" y="849" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">VLAN trunk   •   tagged</text>
+<text x="749" y="878" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">DNS, NTP, HTTPS and</text>
+<text x="749" y="907" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">limited ICMP by rule</text>
+<rect x="1117" y="778" width="397" height="156" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="1139" y="815" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">VLAN 110   /   management</text>
+<text x="1139" y="849" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">MTU 1500   •   Access port</text>
+<text x="1139" y="878" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Standalone VCF Installer</text>
+<text x="1139" y="907" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Nested hosts tag VLAN 110.</text>
+<path d="M688 856h39 M1078 856h39 M1310 934v34" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="83" y="968" width="1431" height="80" rx="15" fill="#006b62" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="106" y="1002" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">Nested hosts    /    VLAN 4095 trunk    •    two VMXNET3 adapters per active host</text>
+<text x="106" y="1032" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#ffffff" text-anchor="start">110   Management       •       120   vMotion   /   MTU 9000       •       130   vSAN ESA   /   MTU 9000</text>
+<path d="M308 1048v22" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="83" y="1070" width="465" height="120" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="105" y="1107" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">Nested ESX 1</text>
+<text x="105" y="1141" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">24 vCPU   •   128 GiB assigned</text>
+<text x="105" y="1170" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">3,000 GiB thin capacity disk</text>
+<path d="M308 1190v19" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M791 1048v22" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="566" y="1070" width="465" height="120" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="588" y="1107" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">Nested ESX 2</text>
+<text x="588" y="1141" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">24 vCPU   •   128 GiB assigned</text>
+<text x="588" y="1170" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">3,000 GiB thin capacity disk</text>
+<path d="M791 1190v19" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1274 1048v22" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="1049" y="1070" width="465" height="120" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="1071" y="1107" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">Nested ESX 3</text>
+<text x="1071" y="1141" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">24 vCPU   •   128 GiB assigned</text>
+<text x="1071" y="1170" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">3,000 GiB thin capacity disk</text>
+<path d="M1274 1190v19" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="83" y="1209" width="1431" height="111" rx="15" fill="#e3f5ef" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="105" y="1249" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#006b62" text-anchor="start">Three-host management domain    •    VLAN-backed VPC design</text>
+<text x="105" y="1287" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Inner vCenter    /    SDDC Manager    /    vSphere cluster    /    NSX    /    Management Platform    /    Operations and services</text>
+<rect x="31" y="1391" width="1538" height="84" rx="15" fill="#fff9ed" stroke="#b9712e" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="58" y="1426" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#964d0d" text-anchor="start">PLANNED     /     Supervisor    →    Harbor    →    VKS 3.7.2    →    application</text>
+<text x="58" y="1457" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Proof still to collect on the isolated side includes an uncached image pull, persistent data and a stable service address.</text>
+</svg>

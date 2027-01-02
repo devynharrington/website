@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1190" width="1600" height="1190" role="img" aria-labelledby="title desc"><title id="title">How the files reached the Installer</title><desc id="desc">Three sets of files, three separate receipts. Only the first set supplied the completed management-domain installation.</desc>
+<rect x="0" y="0" width="1600" height="1190" rx="0" fill="#f5f7fa" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<rect x="0" y="0" width="1600" height="166" rx="0" fill="#102941" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="50" y="42" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#92e7cc" text-anchor="start">DEVYN HARRINGTON     /     HOME LAB                                         •     MS-A2     •     VCF 9.1.2</text>
+<text x="1550" y="42" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#ffffff" text-anchor="end">02   /   02</text>
+<text x="48" y="99" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#ffffff" text-anchor="start">How the files reached the Installer</text>
+<text x="50" y="141" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#deebf5" text-anchor="start">Three sets of files, three separate receipts. Only the first set supplied the completed management-domain installation.</text>
+<rect x="50" y="201" width="485" height="222" rx="15" fill="#e3f5ef" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="72" y="244" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#006b62" text-anchor="start">01    Installation media</text>
+<text x="72" y="286" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Mac mini   /   VCF Download Tool</text>
+<text x="72" y="321" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">48 INSTALL files for 16 components</text>
+<text x="72" y="356" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">ESX and Ubuntu ISOs added</text>
+<text x="72" y="391" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#102941" text-anchor="start">77,923,311,496 bytes   •   50 files</text>
+<path d="M291 423v34m-9 -9l9 9 9 -9" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="557" y="201" width="485" height="222" rx="15" fill="#e7f0fc" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="579" y="244" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#195699" text-anchor="start">02    Companion files</text>
+<text x="579" y="286" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Mac mini   /   artifact download</text>
+<text x="579" y="321" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Depot registration and activation</text>
+<text x="579" y="356" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Six components for later work</text>
+<text x="579" y="391" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#102941" text-anchor="start">4,255,617,602 bytes   •   40 files</text>
+<path d="M798 423v34m-9 -9l9 9 9 -9" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="1064" y="201" width="485" height="222" rx="15" fill="#e7f0fc" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="1086" y="244" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#195699" text-anchor="start">03    Workload media</text>
+<text x="1086" y="286" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Windows   /   reviewed SMB return</text>
+<text x="1086" y="321" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">115 archives, 8 metadata files</text>
+<text x="1086" y="356" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">12 virtual appliance files</text>
+<text x="1086" y="391" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#102941" text-anchor="start">22,956,844,540 bytes   •   135 files</text>
+<path d="M1305 423v34m-9 -9l9 9 9 -9" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="50" y="461" width="1499" height="129" rx="15" fill="#102941" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="80" y="506" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#ffffff" text-anchor="start">Connected staging    /    4 TB NVMe datastore on physical ESX</text>
+<text x="80" y="543" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#ffffff" text-anchor="start">Verify the source, upload over HTTPS, then read every byte back and compare SHA-256 before rotating local copies.</text>
+<text x="80" y="574" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#b8d6f2" text-anchor="start">Create separate ISO files and verify them again. The main image was assembled as a stream to fit the mini’s free space.</text>
+<path d="M414 590v34m-9 -9l9 9 9 -9" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="50" y="628" width="730" height="132" rx="15" fill="#e3f5ef" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="72" y="665" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">01    Read-only installation media</text>
+<text x="72" y="699" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Main ISO   •   77,923,416,064 bytes including formatting</text>
+<text x="72" y="728" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">A separate small image supplied additional metadata.</text>
+<rect x="805" y="628" width="744" height="132" rx="15" fill="#e7f0fc" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="827" y="665" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#195699" text-anchor="start">02 + 03    Retained for the next phase</text>
+<text x="827" y="699" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Companion and Windows ISOs verified on the datastore.</text>
+<text x="827" y="728" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Detached at handoff. Import and pull tests still pending.</text>
+<path d="M50 800H1550" fill="none" stroke="#964d0d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<rect x="425" y="780" width="750" height="40" rx="15" fill="#f5f7fa" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="800" y="808" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#964d0d" text-anchor="middle">VIRTUAL MEDIA HANDOFF    /    NO GUEST NETWORK ROUTE</text>
+<path d="M291 820v34m-9 -9l9 9 9 -9" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="50" y="858" width="730" height="130" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="72" y="895" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">Admin VM    /    upload client</text>
+<text x="72" y="929" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Mount the installation tree inside the isolated network.</text>
+<text x="72" y="958" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Use the internal Installer endpoint and a protected session.</text>
+<rect x="805" y="858" width="744" height="130" rx="15" fill="#ffffff" stroke="#c5d3df" stroke-width="2" stroke-dasharray="none"/>
+<text x="827" y="895" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#006b62" text-anchor="start">Installer    /    service-side reader</text>
+<text x="827" y="929" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">Verify the matching layout as the appliance service user.</text>
+<text x="827" y="958" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#102941" text-anchor="start">48 INSTALL files + 13 metadata paths = 61 verified files.</text>
+<path d="M780 924h25m-9 -9l9 9 -9 9" fill="none" stroke="#006b62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="50" y="1020" width="1499" height="117" rx="15" fill="#006b62" stroke="none" stroke-width="2" stroke-dasharray="none"/>
+<text x="80" y="1067" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#ffffff" text-anchor="start">16 of 16 expected bundle IDs matched    /    No Depot Connection</text>
+<text x="80" y="1107" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#ffffff" text-anchor="start">This verifies the Installer’s local inventory. A lifecycle depot and a working Kubernetes registry require separate checks.</text>
+</svg>
