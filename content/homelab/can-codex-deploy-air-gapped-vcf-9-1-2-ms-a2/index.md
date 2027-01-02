@@ -5,7 +5,7 @@ draft = false
 slug = "can-codex-deploy-air-gapped-vcf-9-1-2-ms-a2"
 author = "Devyn Harrington"
 description = "How Codex used VMware Tools Guest Operations to help deploy VMware Cloud Foundation 9.1.2 on one MS-A2 when my Mac mini had no network route into the lab."
-images = ["/homelab/can-codex-deploy-air-gapped-vcf-9-1-2-ms-a2/00-featured-installer.webp"]
+images = ["/homelab/can-codex-deploy-air-gapped-vcf-9-1-2-ms-a2/00-featured-codex-304-of-304.png"]
 showHero = false
 keywords = ["VCF 9.1.2 offline deployment", "VMware Tools Guest Operations", "VMware Cloud Foundation Installer", "Codex Mac mini", "MINISFORUM MS-A2", "VCF Download Tool", "TEP-less VLAN-backed VPC", "air-gapped home lab"]
 tags = ["Home Lab", "VMware Cloud Foundation", "VCF 9.1", "Codex", "MINISFORUM MS-A2", "Air-Gapped", "NSX", "vSAN", "Automation"]
@@ -16,6 +16,10 @@ showWordCount = false
 showTableOfContents = true
 technicalWalkthrough = true
 enableCodeCopy = true
+
+[[resources]]
+src = "00-featured-installer.webp"
+name = "installer-welcome.webp"
 +++
 
 <link rel="stylesheet" href="/homelab/can-codex-deploy-air-gapped-vcf-9-1-2-ms-a2/story.css">

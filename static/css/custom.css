@@ -765,6 +765,11 @@ details.toc-right a.toc-active::before {
 }
 
 /* Fit wide diagrams and screens without clipping their labels. */
+:is(.thumbnail, .thumbnail_card, .thumbnail_card_related, .home-story-image) img[src*="/00-featured-codex-304-of-304"] {
+  object-fit: contain;
+  background: #181818;
+}
+
 .thumbnail img[src*="/01-successful-five-stage-deployment"],
 .thumbnail img[src*="/supervisor/1.5supervisor"],
 .thumbnail img[src*="/h006-installer-new-vcf-fleet"] {
